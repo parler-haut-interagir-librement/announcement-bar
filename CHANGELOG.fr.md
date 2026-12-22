@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=38ef7acea91912ef2c6cb36c8e3be67f19fa8d3da70a7dbbd98e570f34c07371 -->
+<!-- phil-dev source-sha256=26642ed2b8276ae7429845bdce9f6e7540830fe6943d40bd458c3fc3b645935d -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,14 @@ Tous les changements notables de `phil/announcement-bar` seront consignés dans 
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-22
 
-La prochaine version est la 0.1.1-alpha.
+### Modifié
+
+- Exige `phil/url` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
+
+## 0.1.1-alpha - 2026-12-01
 
 ### Sécurité
 
